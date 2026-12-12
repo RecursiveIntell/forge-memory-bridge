@@ -1,5 +1,9 @@
 # forge-memory-bridge
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/forge-memory-bridge) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> Use the workspace for lifecycle receipts and the maintained legacy converter. Existing consumers can inspect the original source here.
+
 Transformation layer from Forge export envelopes to `semantic-memory`
 projection import batches.
 
