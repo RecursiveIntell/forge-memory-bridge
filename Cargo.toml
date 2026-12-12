@@ -1,4 +1,6 @@
 [package]
+# This snapshot is retained for reproducibility. Releases come from Libraries.
+publish = false
 name = "forge-memory-bridge"
 version = "0.1.1"
 edition = "2021"
